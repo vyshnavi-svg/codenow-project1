@@ -1,0 +1,443 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: white;
+}
+
+.header{
+    width: 100%;
+    height: 80px;
+    margin: 0;
+    margin-top: 0px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+
+}
+.header i{
+    font-size: 25px;
+    color: green;
+    display: none;
+}
+.header .title h2 span{
+    color: green;
+}
+.header .links a{
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+.header .links a{
+    text-decoration: none;
+    color: blue;
+    margin: 0 5px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: all ease-out 150ms;
+}
+.header .links a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 4px;
+    background: green;
+    border-radius: 3px;
+    transition: all ease-in 0.3s;
+}
+.header .links a:hover::after{
+    width: 100%;
+}
+.hero-section{
+    width: 100%;
+    margin-top: 20px;
+    height: 550px;
+    padding: 20px 5%;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 30px;
+}
+.hero-section .left{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+.hero-section .left .slogan{
+    color: darkblue;
+    font-weight: 550;
+    margin: 10px ;
+    padding: 10px 20px;
+    text-align: center;
+    border: 2px solid lightblue;
+    background-color: lightblue;
+    border-radius: 30px;
+    font-size: medium;
+    margin-top: 300px;
+}
+.hero-section .left .large-text{
+    font-size: 65px;
+    margin: 5px;
+    padding: 2px;
+}
+.hero-section .left .large-text span{
+    color: blue;
+}
+.hero-section .left p{
+    text-align: justify;
+    font-size: 22px;
+    margin: 5px;
+    font-weight: 550;
+    padding: 10px;
+}
+.hero-section .left .btn{
+    padding: 10px ;
+    margin: 5px;
+    background-color: blue;
+    color: white;
+    border: black;
+    font-size: 15px;
+    font-weight: 550;
+    text-align: center;
+    cursor: pointer;
+}
+.hero-section .right{
+    width: 50%;
+    height: 100%;
+    background: url('banner.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    margin-top: 200px;
+}
+.hero-section .right img{
+    width: 100%;
+    height: 100%;
+}
+.container{
+    width: 100%;
+    padding: 25px 5%;
+    background-color: white;
+    margin-top: 180px;
+}
+.container .title{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    font-size: 3em;
+}
+.container .title h2{
+    margin: 25px;
+    font-size: 40px;
+    font-weight: 600;
+    color: black;
+    animation: infinite;
+    background: url(fire.jpeg);
+    color: transparent;
+    background-clip: text;
+}
+.container .card-container{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:30px
+}
+.container .card-container .card{
+    width: 25%;
+    height: 400px;
+    background: white;
+    border: 2px solid green;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    cursor: pointer;
+}
+.container .card-container .card :hover{
+    background-color: lightgrey;
+    box-shadow: 0 10px 15px rgb(0, 0, 0);
+}
+.container .card-container .card img{
+    width: 100%;
+    height: 400px;
+    border-radius:5px;
+    object-fit: cover;
+    overflow: hidden;
+}
+.container .card-container .card p{
+    text-align: justify;
+    color: blue;
+    font-size: 1em;
+    font-weight: 500;
+    padding: 0 10px;
+}
+
+
+.container1 h1 {
+    font-size: 30px;
+    margin-top: 35px;
+
+    
+}
+
+.container1 .card-container1 {
+    width: 100%;
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5em;
+    margin-right: 25px;
+    margin-left: 30px;
+    overflow: hidden;
+}
+
+.container1 .card-container1 .card1{
+    width: 100%;
+    height: 400px;
+    border: 2px solid rgb(198, 19, 19);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all ease-in 350ms;
+    overflow: hidden;
+    align-items: start;
+    justify-content: start;
+    gap: 10px;
+
+}
+.container1 .card-container1 .card1:hover{
+    box-shadow: 8px 0 2px grey;
+    transform: translateX(10px);
+}
+
+.container1 .card-container1 .card1 .icon1{
+    width: 100%;
+    height: 180px;
+    background-color: rgb(118, 229, 181);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container1 .card-container1 .card1 p{
+    text-align: justify;
+    color: blue;
+    font-size: 1em;
+    font-weight: 500;
+    line-height: 25px;
+    padding: 0 20%;
+}
+
+.container1 .card-container1 .card1 i{
+    font-size: 4.5em;
+    color: white;
+    transition: all ease-in 300ms;
+}
+.container1 .card-container1 .card1:hover i{
+    rotate: 360deg;
+}
+.about-information{
+    width: 100%;
+    padding: 20px 5%;
+    color: black;
+    margin-top: 90px;
+}
+.about-information h1{
+    margin-bottom: 40px;
+}
+.about-information .information{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 1.5em;
+    padding: 20px;
+
+}
+.about-information .information img{
+    width: 50%;
+    height: 400px;
+    object-fit: cover;
+    border: 2px solid green;
+    border-radius: 8px;
+
+}
+.about-information .information .details p{
+    font-size: 25px;
+    font-weight: 30px;
+}
+.footer{
+    width: 100%;
+    height: 300px;
+    background-color: black;
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.footer .col-3{
+    width: 35%;
+    
+    border-radius: 4px;
+    color: white;
+    padding: 15px;
+}
+
+.footer .col-2{
+    width: 20%;
+    border-radius: 5px;
+    color: white;
+    padding: 15px;
+}
+
+.footer h2{
+    margin-bottom: 15px;
+}
+
+.footer ul{
+    list-style: none;
+}
+
+.footer ul li{
+    margin-bottom: 10px;
+}
+
+.footer ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: all 0.2s ease-in;
+}
+
+.footer ul li a:hover{
+    color: lightgray;
+    padding-left: 5px;
+}
+
+.copy{
+    width: 100%;
+    height: 40px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+@media screen and (max-width:500px) {
+    .header .links{
+        display: none;
+    }
+    .header i{
+        display: block;
+    }
+    .hero-section {
+    flex-direction: column-reverse;
+    height: 850px;
+    margin-bottom: 800px;
+    }
+    .hero-section .left{
+        width: 100%;
+        height: 50%;
+        padding-top: 20px;
+        gap: 12px;
+    }
+    .hero-section .left .large-text{
+        font-size: 1.5em;
+    }
+    .hero-section .right{
+        width: 100%;
+        height: 50%;
+    }
+    .container .title h2{
+        font-size: 1.8em;
+        gap: 5em;
+    }
+    .container .card-container{
+        flex-direction: column;
+    }
+    .container .card-container .card{
+        width: 100%;
+        height: 500px;
+    
+    }
+    .container1{
+        margin-top: 900px;
+    }
+    .container1 .h1{
+        font-size: 1.6em;
+    }
+    .container1 .card-container1{
+        flex-direction: column;
+    }
+    .container1 .card-container1 .card1{
+        width: 100%;
+        height: 300px;
+    }
+    .about-information .information{
+        flex-direction: column;
+        height: 800px;
+    }
+    .about-information .information:nth-child(2){
+        flex-direction: column-reverse;
+        margin-bottom: 30px;
+    }
+    .about-information .information img{
+        width: 100%;
+        height: 300px;
+    }
+    .about-information .information .details{
+        width: 100%;
+    }
+    .footer{
+        width: 100%;
+        height: 600px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1.25em;
+        flex-wrap: wrap;
+    }
+    .footer .col-3{
+        width: 40%;
+        height: 50%;
+    }
+    .footer .col-2{
+        width: 40%;
+        height: 50%;
+    }
+
+
+
+
+}
